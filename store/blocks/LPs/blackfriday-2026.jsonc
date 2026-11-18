@@ -1,0 +1,16 @@
+{
+    "store.custom#blackfriday-2026": {
+        "children": [
+            "rich-text#bf-title"
+        ]
+    },
+
+    "rich-text#bf-title": {
+        "title": "Texto da Black Friday 2026",
+        "props": {
+            "text": "## Black Friday 2026",
+            "blockClass": "bfTitle"
+        }
+    }
+
+}
